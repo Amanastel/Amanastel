@@ -1,321 +1,148 @@
-<h1 align="center">Hi 👋, I'm Aman Astel</h1>
-<div>
-<div width="100%" display="flex">
-<h3 >As a Software Developer, my primary expertise centers around Java-related technologies. I specialize in Spring Boot, demonstrating proficiency in building robust and scalable back-end solutions. Complementing this, I have a strong foundation in JavaScript, utilizing its capabilities for dynamic and interactive front-end development. My skills extend to a basic understanding of Python Django, showcasing rapid adaptability to diverse technologies. I am dedicated to creating efficient and functional web applications with a focus on both back-end and front-end development.</h3>
-<h3> Currently looking for a new opprtunity</h3>
-</div>
-<br/>
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=amanastel&label=Profile%20views&color=0e75b6&style=flat" alt"Amanastel" /> </p>
-
- ![MasterHead](https://www.careerguide.com/career/wp-content/uploads/2020/03/full-stack-development.gif) 
-<!-- <div width="100%"  style="margin-auto"> -->
-</div>
-
-<!-- 
-<p><img align="center" src="https://github.com/Adam-pw/Adam-pw/blob/main/animation_500_kxa883sd.gif" align="center"></p>
--->
-
-
-<!-- [![MasterHead](https://www.careerguide.com/career/wp-content/uploads/2020/03/full-stack-development.gif)] -->
-<img align="center" src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png">
-<img align="center" src="https://readme-typing-svg.herokuapp.com?font=Fira%20Code+Daughter&amp;color=ff9999&amp;size=20&amp;lines=Hey!+It's+Aman+Kumar!;Software+Developer👨🏻‍💻;" style="width: 100%;">
-<img align="center" src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png"> 
-
-
-
-<p> <a href="https://www.linkedin.com/in/aman-astel-18a543198/"
-" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" /></a> <a \ 
-  <a href="https://amanastel.github.io/" target="text-decoration:none">
-   <img height="30" src="https://img.shields.io/badge/My%20Portfolio%20%E2%86%92-gray.svg?colorA=655BE1&colorB=4F44D6&style=for-the-badge"/>
-</a>
-</p>
-
-
- ## 🙋‍♂️ About Me
-
-- 👯 I’m looking to work as **Software Developer**
-
-- 👨‍💻 All of my projects are available at **[My Github Repositories](https://github.com/Amanastel?tab=repositories)**
-- My Portfolio **[My Portfolio](https://amanastel.github.io/)**
-- 📫 How to reach me **amankumar.ak0012@gmail.com**
-- ⚡ Fun fact :Did you know that the name "Java" was inspired by the Java coffee, which was consumed in large quantities by the language's creators during its development? The original     name for the language was supposed to be "Oak," but due to trademark issues, it was changed to "Java." Additionally, the first public release of Java, known as JDK 1.0, was       
-    launched on January 23, 1996.
-
-- 🌎 Today’s the day: let’s write some code and change the world 🌎
+<h1 align="center">👋 Hi, I'm Aman Astel</h1>
 
 <div align="center">
-
-<div>
-
-
-
-
-
-
- 
-<div align="left"><h2 > 🌐 Socials</h2> 
-  <p align="left"></p>
-<img align="left" width="70" alt="tools" src="https://camo.githubusercontent.com/beb64ff21c883e318e4f5db5231c2ba4175705bea1c9249e82a41ab375db4f75/68747470733a2f2f6d65646961322e67697068792e636f6d2f6d656469612f51737347456d706b79454f684243623765312f67697068792e6769663f6369643d656366303565343761306e336769316266716e74716d6f62386739616964316f796a327772336473336d67373030626c267269643d67697068792e676966"/>
-<br/>
-
-<p align="left">
-<a href = "https://www.linkedin.com/in/aman-astel-18a543198/" target="_blank"><img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
- <!--
-  <a href = "https://www.instagram.com/aman_astel/" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
-  -->
-<a href = "amankumar.ak0012@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://drive.google.com/file/d/1_CgcV_-BkE3kGg8he1r7j4YNAi8HUESy/view?usp=sharing" target="_blank"><img src="https://img.shields.io/badge/Resume-%2396060C.svg?style=for-the-badge&logo=packer&logoColor=white" target="_blank" alt="resume"/></a>
+<h3>🚀 AI Software Engineer | Backend & Agentic Systems Developer</h3>
+<p>
+🎯 Building intelligent, scalable systems that combine AI reasoning with robust backend engineering.  
+Specializing in <b>LLM Integrations, Multi-Agent Architectures, LangGraph, LangChain, and MCP</b> with deep expertise in <b>Python, FastAPI, Java (Spring Boot), and Cloud SaaS</b>.
 </p>
-   </div>                                                                                                              
- <br/>   
- 
- 
- </div>
+</div>
 
- # 💻 My favorite tools and skills
+---
 
+![MasterHead](https://www.careerguide.com/career/wp-content/uploads/2020/03/full-stack-development.gif)
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/aman-astel-18a543198/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white&style=for-the-badge"/></a>
+  <a href="https://amanastel.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-4F44D6?logo=vercel&logoColor=white&style=for-the-badge"/></a>
+  <a href="mailto:amankumar.ak0012@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Gmail-D14836?logo=gmail&logoColor=white&style=for-the-badge"/></a>
+</p>
+
+---
+
+## 🧠 About Me
+
+- 💼 AI & Backend Engineer with experience in **LangGraph, LangChain, MCP, RAG & LLM Systems**
+- 🔍 Focused on building **Multi-Agent Architectures**, AI-driven automation pipelines & real-time systems  
+- ⚙️ Skilled in **Python (FastAPI, Flask)** and **Java (Spring Boot)** microservices  
+- ☁️ Hands-on with **AWS, GCP, Docker, Nginx**, and CI/CD  
+- 🤖 Experienced in **GPT, Claude Code, Mistral, Llama 3, and Hugging Face models**
+- 🧩 Enjoy designing **modular AI orchestration systems** with reasoning, memory & dynamic routing
+- 🔥 Currently building **MCP-based Agent Frameworks** integrating LangGraph, FastAPI, and GPT  
+- 🎯 Open for roles: **AI Engineer | Backend Engineer | AI Infra Developer**
+
+---
+
+## 🧩 Featured AI Projects
+
+### 🧠 [LangGraph Calendar Multi-Agent System](https://github.com/Amanastel/langgraph_calendar-agent)
+> Built a **multi-agent orchestration system** using **LangGraph + MCP** for intelligent calendar automation.  
+> Features time-aware orchestration, scheduling, rescheduling, and analysis using LLMs.
+
+**Tech:** LangGraph, MCP, FastAPI, OpenAI GPT, Google Calendar API, Multi-Agent Flow
+
+---
+
+### ⚙️ [AI Planner & Executor System](https://github.com/Amanastel/AIPlannerExecutor)
+> Converts natural language into executable tool calls using BAML and executes step-by-step workflows.  
+> Part of Superfuel AI challenge — demonstrates autonomous planning without LLM runtime dependence.
+
+**Tech:** Python, BAML, LangChain, Tool Orchestration, Step Execution Framework
+
+---
+
+### 🤖 [PDF-based Chatbot AI](https://github.com/Amanastel/pdf-chatbot)
+> AI assistant to query PDFs using vector embeddings and RAG pipeline built with **LangChain + OpenAI API**.
+
+**Tech:** LangChain, OpenAI GPT, FAISS, Streamlit, Python
+
+---
+
+### 🏨 [Hotel Management Microservices](https://github.com/Amanastel/hotel-management)
+> Scalable microservice-based system for hotel management with **OAuth2 authentication & service isolation.**
+
+**Tech:** Java, Spring Boot, MySQL, Docker, REST APIs
+
+---
+
+## 🧰 Tech Stack & Skills
 
 <table>
-  <tr>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=gradle" width="48" height="48" alt="docker" />
-      <br>gradle
-    </td>
-   <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=maven" width="48" height="48" alt="maven" />
-      <br>maven
-    </td>
-    <td align="center" width="96">
-      <a href="#macropower-tech">
-        <img src="https://techstack-generator.vercel.app/java-icon.svg" alt="icon" width="48" height="48" />
-      </a>
-      <br>java
-    </td>
-    <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/docker-icon.svg" alt="icon" width="48" height="48" />
-      <br>docker
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=spring" width="48" height="48" alt="spring" />
-      <br>spring
-    </td>
-    <td align="center" width="96">
-      <a href="#macropower-tech">
-        <img src="https://techstack-generator.vercel.app/mysql-icon.svg" alt="icon" width="48" height="48" />
-      </a>
-      <br>mysql
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=idea" alt="icon" width="48" height="48" />
-      <br>idea
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=firebase" alt="icon" width="48" height="48" />
-      <br>firebase
-    </td>
-    <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="icon" width="48" height="48" />
-      <br>python
-    </td>
-    <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/aws-icon.svg" alt="icon" width="48" height="48" />
-      <br>AWS
-    </td>
-  <tr>
-    <td align="center" width="96"> 
-        <img src="https://user-images.githubusercontent.com/25181517/192108372-f71d70ac-7ae6-4c0d-8395-51d8870c2ef0.png" width="48" height="48" alt="Git" />
-      <br>Git
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=github" width="48" height="48" alt="GitHub" />
-      <br>Github
-    </td>
-    <td align="center"  width="96">
-        <img src="https://skillicons.dev/icons?i=hibernate" width="48" height="48" alt="Laravel" />
-      <br>hibernate
-    </td>
-    <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/js-icon.svg" alt="icon" width="48" height="48" />
-      <br>JavaScript
-    </td>
-   <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=html" width="48" height="48" alt="html" />
-      <br>html
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=css" width="48" height="48" alt="css" />
-      <br>CSS
-    </td>
-    <td align="center"  width="96">
-        <img src="https://skillicons.dev/icons?i=bootstrap" width="48" height="48" alt="bootstrap" />
-      <br>Bootstrap
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=postgres" width="48" height="48" alt="postgres" />
-      <br>postgres
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=netlify" width="48" height="48" alt="netlify" />
-      <br>netlify
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=linux" width="48" height="48" alt="linux" />
-      <br>linux
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=django" width="48" height="48" alt="linux" />
-      <br>Django
-    </td>
-    
-  <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=python" width="48" height="48" alt="linux" />
-      <br>python
-    </td>
-
-<td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="linux" />
-      <br>Git
-    </td>
-
-  <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=ai" width="48" height="48" alt="linux" />
-      <br>Ai
-    </td>
-    
-   <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=mongodb" width="48" height="48" alt="linux" />
-      <br>Mongodb
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=spring" width="48" height="48" alt="linux" />
-      <br>spring
-    </td>
-      <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=sqlite" width="48" height="48" alt="linux" />
-      <br>sqlite
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=vue" width="48" height="48" alt="linux" />
-      <br>Vue
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=postman" width="48" height="48" alt="linux" />
-      <br>postman
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=bots" width="48" height="48" alt="linux" />
-      <br>bots
-    </td>
-  </tr>
+<tr>
+<td align="center"><img src="https://skillicons.dev/icons?i=python" width="48"/><br>Python</td>
+<td align="center"><img src="https://skillicons.dev/icons?i=java" width="48"/><br>Java</td>
+<td align="center"><img src="https://skillicons.dev/icons?i=fastapi" width="48"/><br>FastAPI</td>
+<td align="center"><img src="https://skillicons.dev/icons?i=spring" width="48"/><br>Spring Boot</td>
+<td align="center"><img src="https://skillicons.dev/icons?i=flask" width="48"/><br>Flask</td>
+<td align="center"><img src="https://skillicons.dev/icons?i=langchain" width="48"/><br>LangChain</td>
+<td align="center"><img src="https://skillicons.dev/icons?i=graphql" width="48"/><br>LangGraph</td>
+<td align="center"><img src="https://skillicons.dev/icons?i=ai" width="48"/><br>MCP / Agents</td>
+</tr>
+<tr>
+<td align="center"><img src="https://skillicons.dev/icons?i=docker" width="48"/><br>Docker</td>
+<td align="center"><img src="https://skillicons.dev/icons?i=aws" width="48"/><br>AWS</td>
+<td align="center"><img src="https://skillicons.dev/icons?i=postgres" width="48"/><br>PostgreSQL</td>
+<td align="center"><img src="https://skillicons.dev/icons?i=mysql" width="48"/><br>MySQL</td>
+<td align="center"><img src="https://skillicons.dev/icons?i=mongodb" width="48"/><br>MongoDB</td>
+<td align="center"><img src="https://skillicons.dev/icons?i=postman" width="48"/><br>Postman</td>
+<td align="center"><img src="https://skillicons.dev/icons?i=git" width="48"/><br>Git</td>
+<td align="center"><img src="https://skillicons.dev/icons?i=github" width="48"/><br>GitHub</td>
+</tr>
 </table>
 
+---
 
-<!-- Total Stats
-## 📊 GitHub Stats:
-![](https://github-readme-stats-sigma-five.vercel.app/api?username=amanastel&theme=gotham&hide_border=false&include_all_commits=false&count_private=true)<br/>
+## ⚙️ AI & Backend Expertise
 
+- 🧠 **LLM-Oriented Engineering:** GPT, Claude Code, Mistral, Llama, Hugging Face models  
+- 🧩 **AI Frameworks:** LangChain, LangGraph, MCP, OpenAI Realtime API  
+- 🔄 **RAG Pipelines:** Vector DBs, FAISS, Embeddings, Query Re-ranking  
+- ⚙️ **Backend:** FastAPI, Flask, Spring Boot, REST APIs, OAuth2  
+- ☁️ **DevOps & Infra:** Docker, AWS EC2, GCP, Nginx, CI/CD  
+- 🧱 **Databases:** PostgreSQL, MySQL, MongoDB  
+- 📡 **Integrations:** Twilio, Speech-to-Text APIs, Google APIs
 
-![](https://github-readme-streak-stats.herokuapp.com/?user=amanastel&theme=gotham&hide_border=false)<br/>
+---
 
+## 🧩 AI System Architecture Expertise
 
-![](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=amanastel&theme=gotham&hide_border=false&include_all_commits=false&count_private=true&layout=compact)
+- Built **multi-agent architectures** with supervisor routing, intent classification, and autonomous collaboration  
+- Implemented **MCP + LangGraph orchestration** with time-aware reasoning  
+- Designed **API-driven AI services** for scheduling, communication, and document understanding  
+- Created **end-to-end deployment pipelines** for scalable AI systems  
 
-<br>
+---
 
-## ⚡ Activity Graph
-<img alt="Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=amanastel&theme=gotham&hide_border=true"/>
+## 📊 GitHub Stats
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=amanastel&theme=dark_dimmed&no-frame=false&no-bg=true&margin-w=4)
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=amanastel&theme=gotham" width="48%"/>
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=amanastel&theme=gotham&show_icons=true" width="48%"/>
+</p>
 
-<br>
- -->
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=amanastel&theme=gotham&hide_border=true"/>
+</p>
 
- <!----------------------------------------------------- Let's Connect --------------------------------------------------------->                              <h4 align="center"> <img src='https://raw.githubusercontent.com/rahulbanerjee26/githubProfileReadmeGenerator/main/gifs/handShake.gif' width="30px" height="30px" align="center"> Support Me <img src='https://raw.githubusercontent.com/rahulbanerjee26/githubProfileReadmeGenerator/main/gifs/handShake.gif' width="30px" height="30px" align="center"></h4>
+---
+
+## 🏆 Achievements & Highlights
+
+- 🏗️ Built **LangGraph Multi-Agent System** for Calendar Orchestration (Open Source)
+- 🤝 Led backend team at BXKG, deployed **AI-integrated SaaS products**
+- 🚀 Integrated **LLMs with FastAPI** for real-time intelligent automation
+- 💡 Developed **BAML-based planner-executor** without LLM runtime dependency
+- 🌍 Published several open-source AI utilities and backend frameworks
+
+---
+
+<h4 align="center">☕ Support My Work</h4>
 <p align="center">
 <a href="https://www.buymeacoffee.com/amanastel"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" width="220"/></a>
-</p>           
- 
-
-  <!------------------------------------------------------------My Github Stats------------------------------------------------------------------------->
-               
-
-
-<!-- <img align="right" alt="Coding" width="400" src="https://storage.googleapis.com/media.helloumi.com/125042/channels/FJ3DZITWCY268043HGFACIP9CFUA9XM6.gif"> -->
-
-<!-- ## 📊 My Github Stats: -->
-   
-<!--    <p align="center"> 
-  <img height="228" src="https://github-readme-stats.vercel.app/api/top-langs/?username=trimpham98&langs_count=5&theme=vision-friendly-dark" alt="trimpham98" />
-  <img height="228" src="https://github-readme-streak-stats.herokuapp.com/?user=trimpham98&theme=highcontrast" alt="trimpham98" /> 
-</p> -->
-   
-   
-<!--  <p align="center"><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=amanastel&theme=black-ice&hide_border=true&stroke=0000&background=060A0CD0" alt="amanastel" /></p>
-  <br/>
- <br/>  
-
- <div >
- 
- <a  align="left" width="700px" href="https://github.com/amanastel"><img  width="350px" alt="Aman's Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amanastel&langs_count=9&count_private=true&layout=compact&theme=react&hide_border=true&bg_color=0D1117" /></a>
- <a>&nbsp;<img align="right" src="https://github-readme-stats.vercel.app/api?username=amanastel&show_icons=true&locale=en&theme=react&hide_border=true&bg_color=0D1117" alt="amanastel" /></a>
-
-</div>
- <br/>  
-<div align="right"> 
- <a align="right">&nbsp;<img align="right"  src="https://github-readme-activity-graph.cyclic.app/graph?username=amanastel&bg_color=ffcfe9&color=9e4c98&line=9e4c98&point=403d3d&area=true&hide_border=true" alt="amanastel" /></a>
- </div>
-  -->
-  
-  
-<br/>
-<h2 align="center">
-<img src="https://art.pixilart.com/486745d4bb1ef18.gif"  width="20" height="20" align="center">
- My Github Stats 
-<img src="https://art.pixilart.com/486745d4bb1ef18.gif" width="20" height="20" align="center">
-</h2>
- </h2>
- <p align="center">
-<a href="https://github.com/amanastel">
- </br>   
-  <img  align="center" width="50%" src="https://github-readme-streak-stats.herokuapp.com/?user=amanastel&theme=gotham&hide_border=false"/>
-  
-<div display="grid" grid-template-column="repeat(2,1fr)" width="95" magin="auto">
-  <div>
-<p align="center"><img align="left"  src="https://github-readme-stats-sigma-five.vercel.app/api?username=amanastel&theme=gotham&hide_border=false&include_all_commits=false&count_private=true" alt="aman" width="46%" height="200px"/></p></div>
-<div>
-<!--top lang-->
-<p align="center"><img align="right" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amanastel&show_icons=true&locale=en&layout=compact&theme=github_dark&hide_border=true" alt="aman" height="200px"  width="48%"/></p></div>
-
-<p width="50%" align="center"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=amanastel&theme=gotham&hide_border=true" alt="aman" align="center" /></a>
 </p>
-<!--  <p align="center" margin-left="5"> <a href="https://github.com/ryo-ma/github-profile-trophy" align="center"><img src="https://github-profile-trophy.vercel.app/?username=amanastel&theme=dark_dimmed&no-frame=false&no-bg=true&margin-w=4" alt="aman"
-   width ="100%"    align="center"
-         height="200px" 
-/></a> </p> -->
-<!--  <p align="center">
- <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=amanastel&theme=monokai"  align="center"
-        width="100%" heigth="250px"
-      /></p> -->
 
+---
 
-  <br/>
-
- 
-
- <p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg">
-    <img src="https://readme-typing-svg.demolab.com/?lines=aaaaaThank You for giving your valuable time 😄; To view my GitHub Profile 👩‍🚀 🚀&font=Fira%20Code&center=true&width=440&height=45&color=#0B46B4FC&vCenter=true&size=22&pause=1000"></a>
-</p> 
- <!----------------------------------------------------------------------------------------------------------------------------------------->
-
-    
- ### ✍️ Random Dev Quote
+### ✍️ Dev Quote  
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
-
-
- 
