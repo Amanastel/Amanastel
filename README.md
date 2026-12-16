@@ -3,7 +3,7 @@
 <div align="center">
 <h3>🚀 AI/ML Engineer | LLM Evaluation & Benchmarking · Agentic Systems · LLM Infrastructure</h3>
 <p>
-3+ years building production-grade AI platforms, LLM-powered applications, and scalable backends for Fortune 500 enterprises and 0-to-1 startups.<br/>
+4+ years building production-grade AI platforms, LLM-powered applications, and scalable backends for Fortune 500 enterprises and 0-to-1 startups.<br/>
 I work on <b>LLM and coding-agent evaluation</b> (benchmark task creation, Pass@K experiments, automated verification), <b>multi-agent systems</b> (LangGraph, LangChain, MCP), <b>enterprise RAG</b>, and <b>LLM serving and inference optimization</b>.
 </p>
 </div>
